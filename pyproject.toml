@@ -1,5 +1,5 @@
 [project]
-name = "hunter-mcp"
+name = "iflow-mcp_hunter-mcp"
 version = "0.1.0"
 description = "An MCP interface for the Hunter API"
 readme = "README.md"
@@ -11,3 +11,6 @@ dependencies = [
     "httpx>=0.28.1",
     "mcp[cli]>=1.8.1",
 ]
+
+[project.scripts]
+hunter-mcp = "main:mcp.run"
